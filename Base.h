@@ -12,4 +12,7 @@ public:
     virtual void show() const = 0;
     virtual void save(std::ofstream &out) const = 0;
     virtual void load(std::ifstream &in) = 0;
+    virtual void edit() = 0;
+
+    virtual std::string typeName() const = 0;
 };

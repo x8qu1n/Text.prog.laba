@@ -15,4 +15,6 @@ public:
     void show() const override;
     void save(std::ofstream &out) const override;
     void load(std::ifstream &in) override;
+    void edit() override;
+    std::string typeName() const override { return "Stationery"; }
 };
